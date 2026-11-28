@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-11-28T14:57:41.713Z",
+ "updatedAt": "2026-11-28T23:16:18.612Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,10 +149,10 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 16,
-   "visits": 25010,
-   "favorites": 837,
-   "up": 19,
+   "playing": 6,
+   "visits": 25554,
+   "favorites": 847,
+   "up": 20,
    "down": 15,
    "created": "2026-11-03T08:41:13.267Z",
    "updated": "2026-11-28T12:11:03.832Z",
@@ -192,6 +192,24 @@
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-f10c8fccb3c7b3639fa38622787888eb/768/432/Image/Png/noFilter",
     "https://tr.rbxcdn.com/180DAY-0d8c58e444a5a608477dfd725bcdd681/768/432/Image/Png/noFilter"
+   ]
+  },
+  "72086531480510": {
+   "universeId": 10779147828,
+   "name": "1000 LAYERS",
+   "playing": 1,
+   "visits": 110,
+   "favorites": 0,
+   "up": 0,
+   "down": 0,
+   "created": "2026-11-26T11:09:32.871Z",
+   "updated": "2026-11-28T15:21:52.459Z",
+   "updateLog": [
+    "2026-11-28T15:21:52.459Z"
+   ],
+   "icon": "https://tr.rbxcdn.com/180DAY-94ec59a6ea456804783fa9c3b81edc17/512/512/Image/Png/noFilter",
+   "thumbs": [
+    "https://tr.rbxcdn.com/180DAY-a3e2a34fc735aed78cc73960759696a5/768/432/Image/Png/noFilter"
    ]
   }
  }
