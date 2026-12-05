@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-05T15:07:06.912Z",
+ "updatedAt": "2026-12-05T23:46:10.139Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -150,8 +150,8 @@
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
    "playing": 7,
-   "visits": 35998,
-   "favorites": 1043,
+   "visits": 36632,
+   "favorites": 1058,
    "up": 28,
    "down": 20,
    "created": "2026-11-03T08:41:13.267Z",
@@ -198,7 +198,7 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 352,
+   "visits": 353,
    "favorites": 0,
    "up": 0,
    "down": 1,
