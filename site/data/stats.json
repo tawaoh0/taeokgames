@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-06T05:31:25.238Z",
+ "updatedAt": "2026-12-06T15:07:20.298Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -68,7 +68,7 @@
    "universeId": 10768596354,
    "name": "Steal an EGG in another World 🌏",
    "playing": 0,
-   "visits": 1381,
+   "visits": 1384,
    "favorites": 3,
    "up": 4,
    "down": 4,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 9,
-   "visits": 36990,
-   "favorites": 1065,
+   "playing": 11,
+   "visits": 37743,
+   "favorites": 1078,
    "up": 28,
    "down": 20,
    "created": "2026-11-03T08:41:13.267Z",
