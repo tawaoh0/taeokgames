@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-11T13:24:43.320Z",
+ "updatedAt": "2026-12-12T09:06:55.873Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 1,
-   "visits": 38360,
-   "favorites": 1097,
+   "playing": 0,
+   "visits": 38429,
+   "favorites": 1099,
    "up": 29,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
@@ -198,8 +198,8 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 379,
-   "favorites": 1,
+   "visits": 423,
+   "favorites": 0,
    "up": 1,
    "down": 1,
    "created": "2026-11-26T11:09:32.871Z",
@@ -215,14 +215,15 @@
   "136004957160673": {
    "universeId": 10780167096,
    "name": "Duel of Legends ⚔️ 1v1",
-   "playing": 1,
-   "visits": 68,
-   "favorites": 0,
+   "playing": 0,
+   "visits": 479,
+   "favorites": 3,
    "up": 2,
    "down": 0,
    "created": "2026-12-01T08:38:46.684Z",
-   "updated": "2026-12-11T13:18:57.79Z",
+   "updated": "2026-12-11T17:37:47.697Z",
    "updateLog": [
+    "2026-12-11T17:37:47.697Z",
     "2026-12-11T13:18:57.79Z"
    ],
    "icon": "https://tr.rbxcdn.com/180DAY-7efc36572460b6bbd0e797118c1079f1/512/512/Image/Png/noFilter",
