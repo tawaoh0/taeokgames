@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-15T13:40:03.063Z",
+ "updatedAt": "2026-12-16T08:20:17.796Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 3,
-   "visits": 38771,
-   "favorites": 1117,
+   "playing": 0,
+   "visits": 38839,
+   "favorites": 1122,
    "up": 29,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
@@ -198,7 +198,7 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 452,
+   "visits": 459,
    "favorites": 1,
    "up": 1,
    "down": 1,
@@ -216,7 +216,7 @@
    "universeId": 10780167096,
    "name": "Duel of Legends ⚔️ 1v1",
    "playing": 0,
-   "visits": 497,
+   "visits": 498,
    "favorites": 3,
    "up": 2,
    "down": 0,
@@ -236,23 +236,24 @@
   },
   "97768662374860": {
    "universeId": 10785679562,
-   "name": "Shroom Pixel Legends",
+   "name": "Your pixel legends",
    "playing": 1,
-   "visits": 31,
+   "visits": 126,
    "favorites": 1,
-   "up": 2,
+   "up": 3,
    "down": 0,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-15T12:42:43.338Z",
+   "updated": "2026-12-16T06:38:09.79Z",
    "updateLog": [
+    "2026-12-16T06:38:09.79Z",
     "2026-12-15T12:42:43.338Z"
    ],
-   "icon": "https://tr.rbxcdn.com/180DAY-3dcddc9add4764885164eff84475a184/512/512/Image/Png/noFilter",
+   "icon": "https://tr.rbxcdn.com/180DAY-d63756e6d712e94dfff4c9cfac5260e2/512/512/Image/Png/noFilter",
    "thumbs": [
+    "https://tr.rbxcdn.com/180DAY-273ab24be81a2424133e061e32874b72/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-ab403c2f38fb993775cbb493a74e703e/768/432/Image/Png/noFilter",
     "https://tr.rbxcdn.com/180DAY-f0968d93a807308b12705ec5d697e194/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-801a2bdd85dba4905739549cf8e8a0be/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-a402be51c532724cadf916c8da564787/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-273ab24be81a2424133e061e32874b72/768/432/Image/Png/noFilter"
+    "https://tr.rbxcdn.com/180DAY-220ffacabbbdfc77647401f73c25ba44/768/432/Image/Png/noFilter"
    ]
   }
  }
