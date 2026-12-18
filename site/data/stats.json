@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-18T11:55:12.794Z",
+ "updatedAt": "2026-12-18T21:31:34.571Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 4,
-   "visits": 39044,
-   "favorites": 1131,
+   "playing": 0,
+   "visits": 39120,
+   "favorites": 1134,
    "up": 30,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
@@ -216,7 +216,7 @@
    "universeId": 10780167096,
    "name": "Duel of Legends ⚔️ 1v1",
    "playing": 0,
-   "visits": 513,
+   "visits": 516,
    "favorites": 3,
    "up": 2,
    "down": 0,
@@ -259,17 +259,18 @@
   "104177155611295": {
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
-   "playing": 0,
-   "visits": 7,
+   "playing": 1,
+   "visits": 76,
    "favorites": 0,
    "up": 0,
-   "down": 0,
+   "down": 3,
    "created": "2026-12-14T07:20:50.889Z",
-   "updated": "2026-12-18T08:33:31.232Z",
+   "updated": "2026-12-18T17:42:20.9Z",
    "updateLog": [
+    "2026-12-18T17:42:20.9Z",
     "2026-12-18T08:33:31.232Z"
    ],
-   "icon": "https://tr.rbxcdn.com/180DAY-db8a01e31632823bebc1a3b854c0ff81/512/512/Image/Png/noFilter",
+   "icon": "https://tr.rbxcdn.com/180DAY-5915c191c95cf610cd130f32ab1c17b2/512/512/Image/Png/noFilter",
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-ac378b58fcc8fe780bb847c122dd27dd/768/432/Image/Png/noFilter"
    ]
