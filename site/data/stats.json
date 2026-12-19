@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-19T11:25:08.273Z",
+ "updatedAt": "2026-12-19T16:27:32.772Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -150,7 +150,7 @@
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
    "playing": 0,
-   "visits": 39186,
+   "visits": 39208,
    "favorites": 1135,
    "up": 30,
    "down": 21,
@@ -216,7 +216,7 @@
    "universeId": 10780167096,
    "name": "Duel of Legends ⚔️ 1v1",
    "playing": 0,
-   "visits": 516,
+   "visits": 517,
    "favorites": 3,
    "up": 2,
    "down": 0,
