@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-19T20:49:48.316Z",
+ "updatedAt": "2026-12-20T03:25:46.289Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,8 +149,8 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 1,
-   "visits": 39230,
+   "playing": 3,
+   "visits": 39271,
    "favorites": 1135,
    "up": 30,
    "down": 21,
@@ -260,7 +260,7 @@
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
    "playing": 0,
-   "visits": 120,
+   "visits": 121,
    "favorites": 1,
    "up": 1,
    "down": 3,
