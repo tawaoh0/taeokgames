@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-21T14:04:26.432Z",
+ "updatedAt": "2026-12-21T23:59:09.655Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 4,
-   "visits": 40710,
-   "favorites": 1155,
+   "playing": 5,
+   "visits": 41292,
+   "favorites": 1168,
    "up": 31,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
@@ -200,7 +200,7 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 464,
+   "visits": 465,
    "favorites": 1,
    "up": 1,
    "down": 1,
@@ -240,13 +240,14 @@
    "universeId": 10785679562,
    "name": "Your pixel legends",
    "playing": 0,
-   "visits": 147,
+   "visits": 148,
    "favorites": 2,
    "up": 3,
    "down": 1,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-16T06:38:09.79Z",
+   "updated": "2026-12-21T19:48:46.178Z",
    "updateLog": [
+    "2026-12-21T19:48:46.178Z",
     "2026-12-16T06:38:09.79Z",
     "2026-12-15T12:42:43.338Z"
    ],
@@ -262,7 +263,7 @@
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
    "playing": 0,
-   "visits": 121,
+   "visits": 122,
    "favorites": 1,
    "up": 1,
    "down": 3,
