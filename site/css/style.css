@@ -411,3 +411,14 @@ footer .brand img { height: 48px; }
 .featured-media.icon-mode .big-icon { position: relative; }
 .featured-media.icon-mode .featured-play { position: absolute; }
 .reel-icon span { position: absolute; z-index: 2; }
+
+/* Mobile : la liste des jeux défile à l'horizontale, une carte à la fois, la suivante dépasse */
+@media (max-width: 700px) {
+  .games { display: flex; gap: 14px; margin: 0 calc(var(--pad) * -1); padding: 6px var(--pad) 22px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad); scrollbar-width: none; }
+  .games::-webkit-scrollbar { display: none; }
+  .games > * { flex: 0 0 82%; scroll-snap-align: start; }
+  .games .reveal { transition-delay: 0s; }
+  .games .game { padding: 22px; gap: 12px; }
+  .games .btn-sm { padding: 10px 15px; }
+  #jeux .section-head { margin-bottom: 26px; }
+}
