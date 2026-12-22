@@ -3,7 +3,8 @@
 [build]
   publish = "site"
   # Ne redéploie QUE si le site lui-même change (pas le bot Discord, pas les données de stats) → économise les crédits.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site ':(exclude)site/data' netlify.toml"
+  # Sans cache, Netlify donne la même valeur aux deux références : dans ce cas on déploie, sinon tout serait annulé.
+  ignore = "test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site ':(exclude)site/data' netlify.toml"
 
 [[headers]]
   for = "/*"

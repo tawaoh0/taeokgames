@@ -74,7 +74,7 @@ client.on('interactionCreate', async (i) => {
     });
   }
   if (i.commandName === 'site') {
-    await i.reply('🌐 https://taeok-games.example.com (mets ton URL ici)');
+    await i.reply('🌐 https://taeok-games.netlify.app');
   }
 });
 
