@@ -5,7 +5,8 @@
 
   const placeOf = (url) => (url && url.match(/games\/(\d+)/) || [])[1];
   const list = D.games.filter((g) => !g.placeholder);
-  const g = list.find((x) => slug(x.name) === new URLSearchParams(location.search).get('g'));
+  const wanted = new URLSearchParams(location.search).get('g');
+  const g = list.find((x) => [x.name, ...(x.oldNames || [])].some((n) => slug(n) === wanted));
   const root = $('#gp');
 
   if (!g) {

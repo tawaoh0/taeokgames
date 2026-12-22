@@ -228,7 +228,7 @@
       "url": "https://www.roblox.com/fr/games/137524381681414/"
     },
     {
-      "name": "Mining Extraction Empire",
+      "name": "Empire de la pierre",
       "genre": "Tycoon · Minage",
       "status": "🟢 En ligne",
       "url": "https://www.roblox.com/fr/games/72176707842436/"
@@ -256,6 +256,30 @@
       "genre": "Fusion · Défense",
       "status": "🟢 En ligne",
       "url": "https://www.roblox.com/fr/games/104360879576033/"
+    },
+    {
+      "name": "Empire des Cadeaux de Noël",
+      "genre": "Tycoon · Noël",
+      "status": "🟢 En ligne",
+      "url": "https://www.roblox.com/fr/games/104177155611295/"
+    },
+    {
+      "name": "Your Pixel Legends",
+      "genre": "RPG · Pixel art",
+      "status": "🟢 En ligne",
+      "url": "https://www.roblox.com/fr/games/97768662374860/"
+    },
+    {
+      "name": "Duel des Légendes",
+      "genre": "FPS · Duel",
+      "status": "🟢 En ligne",
+      "url": "https://www.roblox.com/fr/games/136004957160673/"
+    },
+    {
+      "name": "1000 LAYERS",
+      "genre": "Simulateur · Creusage",
+      "status": "🟢 En ligne",
+      "url": "https://www.roblox.com/fr/games/72086531480510/"
     }
   ]
 }
