@@ -120,7 +120,7 @@
   };
   const releases = real.map((g) => {
     const date = g.released || (g.st && g.st.created && g.st.created.slice(0, 10));
-    return date && { date, title: (/^[aeiouyàâéèêîôû]/i.test(g.name) ? 'Sortie d’' : 'Sortie de ') + g.name, desc: 'Nouveau jeu en ligne : ' + g.genre + '.', url: g.url, linkLabel: 'Jouer sur Roblox →', game: g };
+    return date && { date, title: (/^[aeiouàâéèêîôû]/i.test(g.name) ? 'Sortie d’' : 'Sortie de ') + g.name, desc: 'Nouveau jeu en ligne : ' + g.genre + '.', url: g.url, linkLabel: 'Jouer sur Roblox →', game: g };
   }).filter(Boolean);
   const feed = [...D.events, ...releases].sort((a, b) => (b.date || '9999').localeCompare(a.date || '9999'));
   const SHOWN = 5, thisYear = new Date().getFullYear();
