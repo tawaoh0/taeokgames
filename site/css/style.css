@@ -93,6 +93,31 @@ footer .brand img { height: 48px; }
 .stats strong { display: block; font-family: var(--display); font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; letter-spacing: -.04em; background: linear-gradient(120deg, #fff, var(--yellow)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stats span { font-size: 13px; color: var(--muted); font-weight: 500; }
 
+/* ── Cubes de verre (hero) ───────────────────────────────── */
+.hero { isolation: isolate; }
+.cubes { position: absolute; inset: 0; z-index: -1; pointer-events: none; --px: 0; --py: 0; }
+.cube { position: absolute; width: var(--s); height: var(--s); perspective: 700px; transform: translate3d(calc(var(--px) * var(--d) * -1px), calc(var(--py) * var(--d) * -1px), 0); }
+.cube b { position: absolute; inset: 0; transform-style: preserve-3d; animation: cubeSpin var(--t) linear var(--o) infinite; }
+.cube i { position: absolute; inset: 0; border-radius: 20%; border: 1.5px solid rgba(225, 235, 255, .5);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--c1) 48%, transparent), color-mix(in srgb, var(--c2) 26%, transparent));
+  box-shadow: inset 0 0 calc(var(--s) * .22) color-mix(in srgb, var(--c1) 85%, #fff); }
+.cube-v { --c1: #8f6cf2; --c2: #5fc9e2; }
+.cube-c { --c1: #5fc9e2; --c2: #7050e8; }
+.cube i:nth-child(1) { transform: translateZ(calc(var(--s) * .48)); }
+.cube i:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) * .48)); }
+.cube i:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) * .48)); }
+.cube i:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) * .48)); }
+.cube i:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) * .48)); }
+.cube i:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) * .48)); }
+@keyframes cubeSpin {
+  0% { transform: translateY(0) rotateX(-24deg) rotateY(0); }
+  50% { transform: translateY(-22px) rotateX(-38deg) rotateY(180deg); }
+  100% { transform: translateY(0) rotateX(-24deg) rotateY(360deg); }
+}
+.cubes.paused b { animation-play-state: paused; }
+@media (max-width: 700px) { .cube { scale: .55; } .cube:nth-child(2), .cube:nth-child(4), .cube:nth-child(6) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cube b { animation: none; transform: rotateX(-26deg) rotateY(32deg); } }
+
 /* ── Jeu mis en avant ────────────────────────────────────── */
 .featured-wrap { padding: 0 var(--pad) 10px; perspective: 1400px; }
 .featured { display: grid; grid-template-columns: 1.1fr 1fr; border-radius: 30px; overflow: hidden; transform-style: preserve-3d; transition: transform .25s var(--ease); }

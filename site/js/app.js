@@ -1,5 +1,5 @@
 (async () => {
-  const { $, esc, nf, init, reveal, loadStats, slug } = window.FX;
+  const { $, esc, nf, init, reveal, loadStats, slug, still } = window.FX;
   const D = window.TAEOK, S = await loadStats();
 
   // ── Données : stats Roblox rattachées à chaque jeu, tri par visites ──
@@ -81,6 +81,30 @@
         </div>
       </article>`;
   } else { $('#featured').remove(); }
+
+  // ── Cubes de verre flottants derrière le titre ───────────
+  // [gauche %, haut %, taille px, profondeur (vitesse à la souris), durée du tour s, teinte]
+  const CUBES = [
+    [5, 11, 74, 34, 26, 'v'], [15, 37, 40, 18, 20, 'c'], [27, 4, 26, 10, 17, 'c'], [3, 55, 30, 14, 22, 'v'],
+    [90, 9, 58, 28, 24, 'c'], [82, 34, 84, 40, 30, 'v'], [70, 4, 30, 12, 18, 'v'], [95, 48, 34, 16, 21, 'c'],
+  ];
+  const box = $('#cubes');
+  box.innerHTML = CUBES.map(([x, y, s, d, t, c], i) => `
+    <span class="cube cube-${c}" style="left:${x}%;top:${y}%;--s:${s}px;--d:${d};--t:${t}s;--o:${-i * 3.7}s"><b><i></i><i></i><i></i><i></i><i></i><i></i></b></span>`).join('');
+  new IntersectionObserver(([e]) => box.classList.toggle('paused', !e.isIntersecting)).observe(box);
+  if (!still && matchMedia('(hover: hover)').matches) {
+    let tx = 0, ty = 0, x = 0, y = 0, raf = 0;
+    const step = () => {
+      x += (tx - x) * .07; y += (ty - y) * .07;
+      box.style.setProperty('--px', x.toFixed(4)); box.style.setProperty('--py', y.toFixed(4));
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > .002 ? requestAnimationFrame(step) : 0;
+    };
+    addEventListener('pointermove', (e) => {
+      if (box.classList.contains('paused')) return;
+      tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1;
+      if (!raf) raf = requestAnimationFrame(step);
+    }, { passive: true });
+  }
 
   // ── Jeux (triés par stats) ───────────────────────────────
   const STATUS = { live: 'En ligne', beta: 'Bêta ouverte', soon: 'Bientôt' };
