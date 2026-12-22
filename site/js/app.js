@@ -82,9 +82,6 @@
       </article>`;
   } else { $('#featured').remove(); }
 
-  // ── Marquee ──────────────────────────────────────────────
-  $('#marquee').innerHTML = [...D.marquee, ...D.marquee].map((t) => `<span>${esc(t)}</span><i>◆</i>`).join('');
-
   // ── Jeux (triés par stats) ───────────────────────────────
   const STATUS = { live: 'En ligne', beta: 'Bêta ouverte', soon: 'Bientôt' };
   $('#games').innerHTML = games.map((g, i) => {

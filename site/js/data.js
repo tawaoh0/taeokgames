@@ -21,8 +21,6 @@ window.TAEOK = {
 
   // Le jeu « à la une » est choisi automatiquement : c'est le dernier jeu créé (voir `released` / date de création Roblox).
 
-  marquee: ['Tycoon', 'RPG', 'FPS', 'Simulateur', 'Idle', 'Capture', 'Fusion', 'Stratégie', 'Minage'],
-
   // status : 'live' | 'beta' | 'soon'
   // Chaque jeu a sa page (jeu.html?g=<nom-du-jeu>). Deux listes à remplir à la main, par jeu :
   //   banner:  'img/mon-jeu.jpg'   // (facultatif) ta propre bannière 16:9, à déposer dans site/img/ ; utilisée à la une, dans le défilé et la galerie
