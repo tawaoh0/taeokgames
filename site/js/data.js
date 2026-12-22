@@ -21,7 +21,7 @@ window.TAEOK = {
 
   // Le jeu « à la une » est choisi automatiquement : c'est le dernier jeu créé (voir `released` / date de création Roblox).
 
-  marquee: ['Build', 'Script Luau', 'Playtests', 'Events', 'Tournois', 'Sessions live', 'Recrutement ouvert'],
+  marquee: ['Tycoon', 'RPG', 'FPS', 'Simulateur', 'Idle', 'Capture', 'Fusion', 'Stratégie', 'Minage'],
 
   // status : 'live' | 'beta' | 'soon'
   // Chaque jeu a sa page (jeu.html?g=<nom-du-jeu>). Deux listes à remplir à la main, par jeu :
@@ -188,25 +188,11 @@ window.TAEOK = {
     { date: '2026-09-29', title: 'Ajout des guildes sur Shroom Forge', desc: 'Crée ou rejoins une guilde dans Shroom Forge et progresse avec ta team.', url: 'https://www.roblox.com/fr/events/6885583660423185042', linkLabel: 'Voir l\'event sur Roblox →' },
   ],
 
-  team: [
-    { name: 'Taeok',  role: 'Fondateur · Lead build', avatar: 'T' },
-    { name: 'Pseudo', role: 'Scripteur Luau',          avatar: 'P' },
-    { name: 'Pseudo', role: 'Modérateur · Events',      avatar: 'P' },
-    { name: 'Toi ?',  role: 'On recrute',               avatar: '?', open: true },
-  ],
-
-  roles: [
-    { icon: '🧱', name: 'Builder',   desc: 'Tu modélises dans Studio, tu as le sens du détail.' },
-    { icon: '⌨️', name: 'Scripteur', desc: 'Luau, DataStores, systèmes de jeu.' },
-    { icon: '🎮', name: 'Testeur',   desc: 'Tu casses tout et tu nous dis comment.' },
-    { icon: '📣', name: 'Animateur', desc: 'Tu organises les events et fais vivre le Discord.' },
-  ],
-
-  rules: [
-    'Respect avant tout. Zéro insulte, zéro harcèlement, zéro discrimination.',
-    'Pas de spam, pas de pub pour d\'autres serveurs sans accord du staff.',
-    'Pas de triche, d\'exploits ou de scripts malveillants sur nos jeux.',
-    'Les bugs se signalent dans #bugs, pas en vocal à 3h du matin.',
-    'Le staff a le dernier mot. Un souci ? Ouvre un ticket.',
+  // Cartes « Nos réseaux ». Une carte n'apparaît que si son lien est rempli dans `links` en haut du fichier.
+  socials: [
+    { link: 'discord', name: 'Discord', color: '#7050e8', cta: 'Rejoindre le Discord', desc: 'Les annonces, les nouveautés de chaque jeu, et un endroit pour signaler un bug ou proposer une idée.' },
+    { link: 'roblox',  name: 'Groupe Roblox', color: '#5fc9e2', cta: 'Voir le groupe', desc: 'Tous nos jeux réunis au même endroit sur Roblox.' },
+    { link: 'youtube', name: 'YouTube', color: '#ff5c6c', cta: 'Voir la chaîne', desc: 'Nos vidéos.' },
+    { link: 'tiktok',  name: 'TikTok', color: '#ff7ac8', cta: 'Voir le compte', desc: 'Nos vidéos courtes.' },
   ],
 };

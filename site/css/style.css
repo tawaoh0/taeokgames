@@ -2,7 +2,6 @@
    TAEOK GAMES — "Aurora glass"
    Fond aurore vivant, surfaces en verre dépoli, typo XXL à reflet.
 ─────────────────────────────────────────────────────────── */
-@property --a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 :root {
   --bg: #070711;
   --ink: #f6f4ff;
@@ -42,7 +41,7 @@ h1, h2, h3 { font-family: var(--display); line-height: .98; letter-spacing: -.03
 .progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; z-index: 100; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, var(--violet), var(--cyan), var(--yellow)); }
 
 /* ── Verre ───────────────────────────────────────────────── */
-.glass, .game, .featured, .event time, .member, .stats, .rules li, .roles li, .join-card, .nav {
+.glass, .game, .featured, .event time, .stats, .nav {
   background: var(--glass); border: 1px solid var(--stroke);
   -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 20px 50px -20px rgba(0, 0, 0, .6);
@@ -71,12 +70,10 @@ h1, h2, h3 { font-family: var(--display); line-height: .98; letter-spacing: -.03
 /* ── Nav (îlot flottant) ─────────────────────────────────── */
 .nav { position: sticky; top: 14px; z-index: 50; display: flex; align-items: center; gap: 24px; margin: 14px var(--pad) 0; padding: 10px 12px 10px 20px; border-radius: 99px; transition: background .3s; }
 .nav.scrolled { background: rgba(20, 16, 44, .55); }
-.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 800; font-size: 18px; letter-spacing: -.03em; }
-.brand em { font-style: normal; font-weight: 500; color: #bdb2ff; }
-.brand img { width: auto; height: 32px; display: block; filter: drop-shadow(0 4px 12px rgba(95, 201, 226, .35)); transition: transform .4s var(--ease); }
+.brand { display: flex; align-items: center; }
+.brand img { width: auto; height: 42px; display: block; filter: drop-shadow(0 4px 12px rgba(95, 201, 226, .35)); transition: transform .4s var(--ease); }
 .brand:hover img { transform: translateY(-2px) rotate(-3deg); }
-footer .brand img { height: 40px; }
-@keyframes rot { to { --a: 360deg; } }
+footer .brand img { height: 48px; }
 .nav-links { display: flex; gap: 6px; margin-left: auto; font-weight: 600; font-size: 14px; }
 .nav-links a { padding: 8px 16px; border-radius: 99px; color: var(--muted); transition: color .2s, background .2s; }
 .nav-links a:hover { color: #fff; background: var(--glass-2); }
@@ -122,7 +119,7 @@ footer .brand img { height: 40px; }
 @keyframes scroll { to { transform: translateX(-50%); } }
 
 /* ── Sections ────────────────────────────────────────────── */
-.section { padding: clamp(70px, 9vw, 130px) var(--pad); }
+.section { scroll-margin-top: 40px; padding: clamp(70px, 9vw, 130px) var(--pad); }
 .section-alt { background: linear-gradient(180deg, transparent, rgba(255, 255, 255, .03), transparent); }
 .section-head { margin-bottom: 52px; }
 .section-head h2 { font-size: clamp(38px, 6vw, 84px); }
@@ -163,31 +160,14 @@ footer .brand img { height: 40px; }
 .event-link:hover { border-color: #8bdcee; }
 .event p { color: var(--muted); font-size: 15px; }
 
-/* ── Équipe ──────────────────────────────────────────────── */
-.team { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 18px; }
-.member { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px 20px; border-radius: var(--r); text-align: center; }
-.member strong { font-family: var(--display); font-size: 19px; letter-spacing: -.02em; }
-.member > span:last-child { color: var(--muted); font-size: 14px; }
-.avatar { width: 76px; height: 76px; display: grid; place-items: center; font-family: var(--display); font-size: 30px; font-weight: 800; color: #fff; border-radius: 50%; background: conic-gradient(from var(--a), var(--violet), var(--cyan), var(--violet)); animation: rot 8s linear infinite; box-shadow: 0 10px 30px -8px rgba(112, 80, 232, .7); }
-.member.open { border-style: dashed; box-shadow: none; background: transparent; }
-.member.open .avatar { background: var(--glass); color: #bdb2ff; animation: none; box-shadow: none; border: 1px dashed var(--stroke); }
-
-/* ── Rejoindre ───────────────────────────────────────────── */
-.join-card { border-radius: 36px; padding: clamp(32px, 5vw, 68px); display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; background: linear-gradient(135deg, rgba(112, 80, 232, .28), rgba(95, 201, 226, .14)); }
-.join-card h2 { font-size: clamp(34px, 4.8vw, 62px); margin-bottom: 20px; }
-.roles { display: grid; gap: 10px; }
-.roles li { display: flex; gap: 14px; align-items: center; padding: 14px 18px; border-radius: 18px; }
-.role-icon { font-size: 22px; line-height: 1; }
-.roles strong { font-family: var(--display); font-size: 16px; }
-.roles p { font-size: 14px; color: var(--muted); }
-.join-cta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 14px; }
-
-/* ── Règles ──────────────────────────────────────────────── */
-.rules { display: grid; gap: 12px; max-width: 900px; counter-reset: r; }
-.rules li { display: grid; grid-template-columns: 60px 1fr; gap: 18px; align-items: center; padding: 20px 24px; border-radius: 20px; transition: transform .3s var(--ease), border-color .3s; }
-.rules li:hover { transform: translateX(8px); border-color: rgba(255, 255, 255, .3); }
-.rules span { font-family: var(--display); font-size: 32px; font-weight: 800; letter-spacing: -.04em; background: linear-gradient(120deg, #bdb2ff, #8bdcee); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.rules p { font-size: 17px; }
+/* ── Réseaux ─────────────────────────────────────────────── */
+.socials { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 22px; }
+.social { display: flex; flex-direction: column; gap: 14px; min-height: 260px; padding: clamp(28px, 3.6vw, 48px); border-radius: 30px; border: 1px solid var(--stroke); background: linear-gradient(135deg, color-mix(in srgb, var(--c) 42%, transparent), color-mix(in srgb, var(--c) 8%, transparent)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 20px 50px -20px rgba(0, 0, 0, .6); }
+.social:hover { border-color: rgba(255, 255, 255, .38); }
+.social:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.social h3 { font-size: clamp(32px, 4vw, 54px); }
+.social p { color: #d3d0e6; max-width: 40ch; }
+.social strong { margin-top: auto; font-size: 16px; }
 
 /* ── Footer ──────────────────────────────────────────────── */
 .footer { margin: 40px var(--pad) 30px; padding: 30px 32px; border-radius: var(--r); background: var(--glass); border: 1px solid var(--stroke); display: flex; flex-wrap: wrap; align-items: center; gap: 24px; color: var(--muted); font-size: 14px; }
@@ -211,7 +191,7 @@ footer .brand img { height: 40px; }
 
 /* ── Responsive ──────────────────────────────────────────── */
 @media (max-width: 860px) {
-  .featured, .join-card { grid-template-columns: 1fr; }
+  .featured { grid-template-columns: 1fr; }
   .featured-media { min-height: 0; aspect-ratio: 16 / 9; }
 }
 @media (max-width: 700px) {
@@ -221,7 +201,6 @@ footer .brand img { height: 40px; }
   .burger { display: flex; margin-left: auto; }
   #nav-discord { display: none; }
   .event { grid-template-columns: 72px 1fr; gap: 14px; }
-  .rules li { grid-template-columns: 44px 1fr; gap: 12px; padding: 16px; }
   .stats li { border-right: 0; border-bottom: 1px solid var(--stroke); }
   .cursor-glow { display: none; }
 }

@@ -14,7 +14,7 @@
   const like = (st) => (st.up + st.down ? Math.round(st.up / (st.up + st.down) * 100) : null);
 
   // ── Liens ────────────────────────────────────────────────
-  ['nav-discord', 'hero-discord', 'join-discord'].forEach((id) => { $('#' + id).href = D.links.discord; });
+  ['nav-discord', 'hero-discord'].forEach((id) => { $('#' + id).href = D.links.discord; });
   $('#hero-roblox').href = D.links.roblox;
   $('#footer-links').innerHTML = Object.entries(D.links).filter(([k, u]) => u && k !== 'statsUrl')
     .map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${k}</a>`).join('')
@@ -141,14 +141,11 @@
     });
   }
 
-  // ── Équipe / rôles / règles ──────────────────────────────
-  $('#team').innerHTML = D.team.map((m, i) => `
-    <div class="member spot reveal ${m.open ? 'open' : ''}" style="--i:${i}">
-      <span class="avatar">${esc(m.avatar)}</span><strong>${esc(m.name)}</strong><span>${esc(m.role)}</span>
-    </div>`).join('');
-  $('#roles').innerHTML = D.roles.map((r) =>
-    `<li class="spot"><span class="role-icon">${r.icon}</span><div><strong>${esc(r.name)}</strong><p>${esc(r.desc)}</p></div></li>`).join('');
-  $('#rules').innerHTML = D.rules.map((r, i) => `<li class="spot reveal" style="--i:${i}"><span>0${i + 1}</span><p>${esc(r)}</p></li>`).join('');
+  // ── Réseaux : une carte par lien renseigné dans data.js ──
+  $('#socials').innerHTML = D.socials.filter((n) => D.links[n.link]).map((n, i) => `
+    <a class="social spot reveal" href="${esc(D.links[n.link])}" target="_blank" rel="noopener" style="--i:${i};--c:${esc(n.color)}">
+      <h3>${esc(n.name)}</h3><p>${esc(n.desc)}</p><strong>${esc(n.cta)} →</strong>
+    </a>`).join('');
   $('#stats').classList.add('spot');
 
   init();

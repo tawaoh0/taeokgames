@@ -2,7 +2,7 @@
 
 Groupe de créateurs de serveurs Roblox.
 
-- **Site** : `site/index.html` (statique, vanilla JS). Toutes les données (liens, jeux, events, équipe, règles) sont dans `site/js/data.js`.
+- **Site** : `site/index.html` (statique, vanilla JS). Toutes les données (liens, jeux, events, réseaux) sont dans `site/js/data.js`.
 - **Discord** : `discord/STRUCTURE.md` décrit le serveur complet ; `discord/bot/` le crée automatiquement et l'anime (voir son README).
 
 ## Lancer le site en local
@@ -12,7 +12,7 @@ npx serve site
 ## À faire avant de publier
 1. Mettre le vrai lien d'invitation Discord et l'URL du groupe Roblox dans `site/js/data.js` → `links`.
 2. Remplacer les jeux d'exemple par les vrais (nom, statut, lien Roblox).
-3. Compléter l'équipe et les prochains events.
+3. Compléter les prochains events et les réseaux (`links`).
 
 ## Stats des jeux (page `stats.html` + classement de l'accueil)
 Les API Roblox refusent les appels depuis un navigateur : les chiffres sont relevés par un script, puis lus par le site.
