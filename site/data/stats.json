@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-23T13:00:29.162Z",
+ "updatedAt": "2026-12-23T22:30:39.092Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 0,
-   "visits": 41764,
-   "favorites": 1172,
+   "playing": 1,
+   "visits": 41808,
+   "favorites": 1173,
    "up": 32,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
@@ -200,7 +200,7 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 466,
+   "visits": 467,
    "favorites": 1,
    "up": 1,
    "down": 1,
@@ -240,13 +240,14 @@
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
    "playing": 1,
-   "visits": 434,
-   "favorites": 4,
-   "up": 5,
-   "down": 3,
+   "visits": 504,
+   "favorites": 6,
+   "up": 6,
+   "down": 4,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-23T12:14:30.342Z",
+   "updated": "2026-12-23T17:36:02.392Z",
    "updateLog": [
+    "2026-12-23T17:36:02.392Z",
     "2026-12-23T12:14:30.342Z",
     "2026-12-22T21:11:21.582Z",
     "2026-12-22T17:58:37.229Z",
@@ -279,6 +280,22 @@
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-ac378b58fcc8fe780bb847c122dd27dd/768/432/Image/Png/noFilter"
    ]
+  },
+  "84073862341439": {
+   "universeId": 10792733591,
+   "name": "Kaefus ",
+   "playing": 0,
+   "visits": 7,
+   "favorites": 0,
+   "up": 0,
+   "down": 0,
+   "created": "2026-12-22T13:55:56.476Z",
+   "updated": "2026-12-23T22:28:52.578Z",
+   "updateLog": [
+    "2026-12-23T22:28:52.578Z"
+   ],
+   "icon": "https://t7.rbxcdn.com/180DAY-88edbd4c22e4a1b7ef17bb94d78ebde1",
+   "thumbs": []
   }
  }
 }
