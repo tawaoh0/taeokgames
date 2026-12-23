@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-23T04:35:59.797Z",
+ "updatedAt": "2026-12-23T13:00:29.162Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,10 +149,10 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 1,
-   "visits": 41726,
+   "playing": 0,
+   "visits": 41764,
    "favorites": 1172,
-   "up": 31,
+   "up": 32,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
    "updated": "2026-12-22T06:46:49.876Z",
@@ -240,13 +240,14 @@
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
    "playing": 1,
-   "visits": 359,
-   "favorites": 3,
+   "visits": 434,
+   "favorites": 4,
    "up": 5,
-   "down": 2,
+   "down": 3,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-22T21:11:21.582Z",
+   "updated": "2026-12-23T12:14:30.342Z",
    "updateLog": [
+    "2026-12-23T12:14:30.342Z",
     "2026-12-22T21:11:21.582Z",
     "2026-12-22T17:58:37.229Z",
     "2026-12-21T19:48:46.178Z",
@@ -256,9 +257,8 @@
    "icon": "https://tr.rbxcdn.com/180DAY-4c9459e86df51bb4d176005c9103ce91/512/512/Image/Png/noFilter",
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-636f76536a3e219402eee00ae3c17f09/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-ab403c2f38fb993775cbb493a74e703e/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-f0968d93a807308b12705ec5d697e194/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-220ffacabbbdfc77647401f73c25ba44/768/432/Image/Png/noFilter"
+    "https://tr.rbxcdn.com/180DAY-309fb0d924ee9a102a8ca449c35ec0e3/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-d41c806ce7a83064f342a5d4be9ab2fc/768/432/Image/Png/noFilter"
    ]
   },
   "104177155611295": {
