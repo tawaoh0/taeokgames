@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-24T04:41:43.154Z",
+ "updatedAt": "2026-12-24T13:08:37.476Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,8 +149,8 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 1,
-   "visits": 41832,
+   "playing": 2,
+   "visits": 41856,
    "favorites": 1173,
    "up": 32,
    "down": 21,
@@ -239,14 +239,15 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 0,
-   "visits": 533,
+   "playing": 6,
+   "visits": 612,
    "favorites": 7,
    "up": 6,
-   "down": 4,
+   "down": 5,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-23T17:36:02.392Z",
+   "updated": "2026-12-24T11:48:10.08Z",
    "updateLog": [
+    "2026-12-24T11:48:10.08Z",
     "2026-12-23T17:36:02.392Z",
     "2026-12-23T12:14:30.342Z",
     "2026-12-22T21:11:21.582Z",
@@ -258,15 +259,16 @@
    "icon": "https://tr.rbxcdn.com/180DAY-4c9459e86df51bb4d176005c9103ce91/512/512/Image/Png/noFilter",
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-636f76536a3e219402eee00ae3c17f09/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-309fb0d924ee9a102a8ca449c35ec0e3/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-d41c806ce7a83064f342a5d4be9ab2fc/768/432/Image/Png/noFilter"
+    "https://tr.rbxcdn.com/180DAY-d41c806ce7a83064f342a5d4be9ab2fc/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-220ffacabbbdfc77647401f73c25ba44/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-ebaa6029746c0ec95b4ba485ce65c0cf/768/432/Image/Png/noFilter"
    ]
   },
   "104177155611295": {
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
    "playing": 0,
-   "visits": 125,
+   "visits": 126,
    "favorites": 1,
    "up": 1,
    "down": 3,
@@ -285,13 +287,14 @@
    "universeId": 10792733591,
    "name": "Kaefus ",
    "playing": 0,
-   "visits": 7,
+   "visits": 9,
    "favorites": 0,
    "up": 0,
    "down": 0,
    "created": "2026-12-22T13:55:56.476Z",
-   "updated": "2026-12-23T23:57:26.661Z",
+   "updated": "2026-12-24T12:40:57.529Z",
    "updateLog": [
+    "2026-12-24T12:40:57.529Z",
     "2026-12-23T23:57:26.661Z",
     "2026-12-23T22:28:52.578Z"
    ],
