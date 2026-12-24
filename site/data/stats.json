@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-24T13:08:37.476Z",
+ "updatedAt": "2026-12-24T22:26:47.730Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,14 +149,15 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 2,
-   "visits": 41856,
+   "playing": 0,
+   "visits": 41885,
    "favorites": 1173,
    "up": 32,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
-   "updated": "2026-12-22T06:46:49.876Z",
+   "updated": "2026-12-24T21:15:27.944Z",
    "updateLog": [
+    "2026-12-24T21:15:27.944Z",
     "2026-12-22T06:46:49.876Z",
     "2026-12-21T10:54:43.762Z",
     "2026-12-20T21:56:05.125Z",
@@ -185,8 +186,7 @@
     "2026-11-23T03:52:18.088Z",
     "2026-11-22T18:55:38.005Z",
     "2026-11-22T05:59:19.894Z",
-    "2026-11-22T04:36:48.885Z",
-    "2026-11-21T21:18:33.533Z"
+    "2026-11-22T04:36:48.885Z"
    ],
    "icon": "https://tr.rbxcdn.com/180DAY-92367f97eb6e34acc4a227b609cc2a06/512/512/Image/Png/noFilter",
    "thumbs": [
@@ -200,7 +200,7 @@
    "universeId": 10779147828,
    "name": "1000 LAYERS",
    "playing": 0,
-   "visits": 467,
+   "visits": 468,
    "favorites": 1,
    "up": 1,
    "down": 1,
@@ -218,7 +218,7 @@
    "universeId": 10780167096,
    "name": "Duel of Legends ⚔️ 1v1",
    "playing": 0,
-   "visits": 517,
+   "visits": 518,
    "favorites": 3,
    "up": 2,
    "down": 0,
@@ -239,14 +239,15 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 6,
-   "visits": 612,
+   "playing": 1,
+   "visits": 719,
    "favorites": 7,
-   "up": 6,
+   "up": 7,
    "down": 5,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-24T11:48:10.08Z",
+   "updated": "2026-12-24T20:48:32.348Z",
    "updateLog": [
+    "2026-12-24T20:48:32.348Z",
     "2026-12-24T11:48:10.08Z",
     "2026-12-23T17:36:02.392Z",
     "2026-12-23T12:14:30.342Z",
@@ -268,7 +269,7 @@
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
    "playing": 0,
-   "visits": 126,
+   "visits": 128,
    "favorites": 1,
    "up": 1,
    "down": 3,
@@ -287,13 +288,14 @@
    "universeId": 10792733591,
    "name": "Kaefus ",
    "playing": 0,
-   "visits": 9,
+   "visits": 16,
    "favorites": 0,
-   "up": 0,
+   "up": 1,
    "down": 0,
    "created": "2026-12-22T13:55:56.476Z",
-   "updated": "2026-12-24T12:40:57.529Z",
+   "updated": "2026-12-24T15:58:24.589Z",
    "updateLog": [
+    "2026-12-24T15:58:24.589Z",
     "2026-12-24T12:40:57.529Z",
     "2026-12-23T23:57:26.661Z",
     "2026-12-23T22:28:52.578Z"
