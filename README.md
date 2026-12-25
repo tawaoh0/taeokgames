@@ -2,7 +2,7 @@
 
 Groupe de créateurs de serveurs Roblox.
 
-- **Site** : `site/index.html` (statique, vanilla JS). Toutes les données (liens, jeux, events, réseaux) sont dans `site/js/data.js`.
+- **Site** : `site/index.html` (statique, vanilla JS). Les liens, events et réseaux sont dans `site/js/data.js`. Les jeux, codes et mises à jour sont dans `site/data/games.json`, partagé avec le bot Discord.
 - **Discord** : `discord/STRUCTURE.md` décrit le serveur complet ; `discord/bot/` le crée automatiquement et l'anime (voir son README).
 
 ## Lancer le site en local
@@ -20,9 +20,9 @@ Les API Roblox refusent les appels depuis un navigateur : les chiffres sont rele
 ```bash
 node scripts/fetch-stats.mjs     # récupère visites, joueurs, favoris, likes + captures de tous les jeux du groupe
 ```
-- Écrit `site/js/stats.js` (fichier généré, ne pas modifier à la main).
+- Écrit `site/data/stats.json` (fichier généré, ne pas modifier à la main).
 - Les cartes de l'accueil sont triées par visites ; la page Stats permet aussi de trier par joueurs en ligne, favoris et likes.
-- Un jeu ajouté dans `site/js/data.js` récupère ses stats tout seul (le lien `…/games/<placeId>/` fait le lien).
+- Un jeu ajouté dans `site/data/games.json` (ou avec `/jeu ajouter` sur Discord) récupère ses stats tout seul (le lien `…/games/<placeId>/` fait le lien).
 - À relancer régulièrement (ex. une fois par jour) avant de publier le site.
 
 ## Publier sur Netlify sans consommer de crédits pour les stats
@@ -40,4 +40,4 @@ Les stats sont relevées par **GitHub Actions** (gratuit), puis le site les lit 
 Le site garde aussi une copie de `site/data/stats.json` livrée avec lui : si la copie distante est injoignable, il utilise la plus récente des deux.
 Relevé manuel : `node scripts/fetch-stats.mjs`.
 
-Actus : les sorties de jeux apparaissent toutes seules (date = `released` dans `site/js/data.js`, sinon date de création Roblox). Les autres events se saisissent dans `events` du même fichier.
+Actus : les sorties de jeux apparaissent toutes seules (date = `released` dans `site/data/games.json`, sinon date de création Roblox). Les autres events se saisissent dans `events` de `site/js/data.js`.

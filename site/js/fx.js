@@ -91,7 +91,7 @@ window.FX = (() => {
     }
     return { updatedAt: j.updatedAt, games };
   };
-  const grab = async (url, ms) => {
+  const grab = async (url, ms, clean) => {
     try {
       const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
       const r = await fetch(url, { signal: c.signal });
@@ -99,13 +99,32 @@ window.FX = (() => {
       return r.ok ? clean(await r.json()) : null;
     } catch { return null; }
   };
-  const loadStats = async () => {
-    const remote = window.TAEOK?.links?.statsUrl;
-    const [a, b] = await Promise.all([remote ? grab(remote, 2500) : null, grab('data/stats.json', 4000)]);
-    return [a, b].filter(Boolean).sort((x, y) => String(y.updatedAt).localeCompare(String(x.updatedAt)))[0] || null;
+  const newest = async (remote, local, clean) => {
+    const found = await Promise.all([remote ? grab(remote, 2500, clean) : null, grab(local, 4000, clean)]);
+    return found.filter(Boolean).sort((x, y) => String(y.updatedAt).localeCompare(String(x.updatedAt)))[0] || null;
+  };
+  // ── Jeux, codes et mises à jour : même principe, fichier partagé avec le bot Discord ──
+  const cleanGames = (j) => {
+    if (!j || !Array.isArray(j.games)) return null;
+    const arr = (x) => (Array.isArray(x) ? x : []);
+    return { updatedAt: j.updatedAt, games: j.games.filter((g) => g && g.name).map((g) => ({ ...g,
+      url: /^https:\/\/www\.roblox\.com\//.test(g.url) ? g.url : '', icon: CDN.test(g.icon) ? g.icon : null,
+      status: ['live', 'beta', 'soon'].includes(g.status) ? g.status : 'live',
+      color: /^#[0-9a-f]{6}$/i.test(g.color) ? g.color : '#f5e642',
+      genre: g.genre || '', desc: g.desc || '', tags: arr(g.tags), codes: arr(g.codes), updates: arr(g.updates) })) };
+  };
+  // Charge les stats (renvoyées) et la liste des jeux (rangée dans TAEOK.games).
+  const loadData = async () => {
+    const D = window.TAEOK;
+    const [stats, list] = await Promise.all([
+      newest(D.links.statsUrl, 'data/stats.json', clean),
+      newest(D.links.gamesUrl, 'data/games.json', cleanGames),
+    ]);
+    D.games = [...(list ? list.games : []), ...D.games];   // D.games ne contient au départ que la carte « Bientôt »
+    return stats;
   };
 
   const slug = (name) => String(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-  return { $, esc, nf, init, reveal, countUp, still, loadStats, slug };
+  return { $, esc, nf, init, reveal, countUp, still, loadData, slug };
 })();

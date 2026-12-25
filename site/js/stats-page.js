@@ -1,6 +1,6 @@
 (async () => {
-  const { $, esc, nf, init, reveal, loadStats } = window.FX;
-  const D = window.TAEOK, S = await loadStats();
+  const { $, esc, nf, init, reveal, loadData } = window.FX;
+  const D = window.TAEOK, S = await loadData();
   $('#nav-discord').href = D.links.discord;
 
   if (!S) {

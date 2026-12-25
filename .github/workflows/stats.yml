@@ -25,4 +25,5 @@ jobs:
           # sans changement réel (hors date de relevé) on ne commit pas
           if git diff --cached --quiet; then echo "Rien à commiter"; exit 0; fi
           git commit -m "chore: relevé des stats [skip ci]"
+          git pull --rebase   # le bot Discord a pu enregistrer un code entre-temps
           git push

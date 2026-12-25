@@ -1,6 +1,6 @@
 (async () => {
-  const { $, esc, nf, init, loadStats, slug } = window.FX;
-  const D = window.TAEOK, S = await loadStats();
+  const { $, esc, nf, init, loadData, slug } = window.FX;
+  const D = window.TAEOK, S = await loadData();
   $('#nav-discord').href = D.links.discord;
 
   const placeOf = (url) => (url && url.match(/games\/(\d+)/) || [])[1];

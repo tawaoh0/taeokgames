@@ -49,7 +49,7 @@
         {
           "name": "bienvenue",
           "readOnly": true,
-          "topic": "Bienvenue ! Lis les règles et présente-toi."
+          "topic": "Bienvenue ! Lis les règles, puis choisis tes jeux."
         },
         {
           "name": "règles",
@@ -57,46 +57,14 @@
           "topic": "Réagis ✅ pour accepter les règles."
         },
         {
+          "name": "choisis-tes-jeux",
+          "readOnly": true,
+          "topic": "Choisis tes jeux pour afficher leurs salons et recevoir leurs annonces."
+        },
+        {
           "name": "annonces",
           "readOnly": true,
-          "topic": "Sorties, mises à jour, events."
-        },
-        {
-          "name": "présentations",
-          "topic": "Qui es-tu, ce que tu joues, ce que tu veux faire ici."
-        }
-      ]
-    },
-    {
-      "name": "🎮 NOS JEUX",
-      "channels": [
-        {
-          "name": "liens-jeux",
-          "readOnly": true,
-          "topic": "Tous nos jeux Roblox."
-        },
-        {
-          "name": "nouveautés",
-          "readOnly": true,
-          "topic": "Patch notes."
-        },
-        {
-          "name": "bugs",
-          "topic": "Un bug = un message : jeu + description + screenshot."
-        },
-        {
-          "name": "idées",
-          "topic": "Tes suggestions pour nos jeux."
-        },
-        {
-          "name": "playtests",
-          "topic": "Réservé aux testeurs.",
-          "onlyRoles": [
-            "🎮 Testeur",
-            "🧱 Builder",
-            "⌨️ Scripteur",
-            "🛡️ Staff"
-          ]
+          "topic": "Les nouvelles du studio. Chaque jeu a aussi son propre salon d'annonces."
         }
       ]
     },
@@ -107,18 +75,15 @@
           "name": "général"
         },
         {
-          "name": "screens-et-clips",
+          "name": "clips",
+          "oldNames": [
+            "screens-et-clips"
+          ],
           "topic": "Captures, vidéos, moments funs."
         },
         {
           "name": "cherche-équipe",
           "topic": "Trouve des gens avec qui jouer."
-        },
-        {
-          "name": "hors-sujet"
-        },
-        {
-          "name": "memes"
         }
       ]
     },
@@ -145,8 +110,19 @@
         {
           "name": "ressources",
           "topic": "Tutos, plugins, liens utiles."
+        },
+        {
+          "name": "playtests",
+          "topic": "Réservé aux testeurs.",
+          "onlyRoles": [
+            "🎮 Testeur",
+            "🧱 Builder",
+            "⌨️ Scripteur",
+            "🛡️ Staff"
+          ]
         }
-      ]
+      ],
+      "afterGames": true
     },
     {
       "name": "🔊 VOCAUX",
@@ -180,7 +156,8 @@
           "name": "😴 AFK",
           "type": "voice"
         }
-      ]
+      ],
+      "afterGames": true
     },
     {
       "name": "🔒 STAFF",
@@ -198,88 +175,15 @@
         {
           "name": "tickets"
         }
-      ]
+      ],
+      "afterGames": true
     }
   ],
   "rules": [
     "Respect avant tout. Zéro insulte, zéro harcèlement, zéro discrimination.",
     "Pas de spam, pas de pub pour d'autres serveurs sans accord du staff.",
     "Pas de triche, d'exploits ou de scripts malveillants sur nos jeux.",
-    "Les bugs se signalent dans #bugs, pas en vocal à 3h du matin.",
-    "Le staff a le dernier mot. Un souci ? Ouvre un ticket dans #tickets."
-  ],
-  "games": [
-    {
-      "name": "Terravora",
-      "genre": "Guerre de territoires",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/97611163590541/"
-    },
-    {
-      "name": "Shroom Forge",
-      "genre": "Idle · Collection",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/86062750127411/"
-    },
-    {
-      "name": "Break Up Ores",
-      "genre": "Simulateur · Minage",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/137524381681414/"
-    },
-    {
-      "name": "Empire de la pierre",
-      "genre": "Tycoon · Minage",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/72176707842436/"
-    },
-    {
-      "name": "Steal an EGG in another World",
-      "genre": "Aventure · Œufs",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/104628684949493/"
-    },
-    {
-      "name": "Steal an Egg of KAIJU",
-      "genre": "Œufs · Vol",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/76816035021821/"
-    },
-    {
-      "name": "Pocket KAIJU Evolution",
-      "genre": "Capture · Tour par tour",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/117575285552293/"
-    },
-    {
-      "name": "Merge a Horde of Easter Eggs",
-      "genre": "Fusion · Défense",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/104360879576033/"
-    },
-    {
-      "name": "Empire des Cadeaux de Noël",
-      "genre": "Tycoon · Noël",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/104177155611295/"
-    },
-    {
-      "name": "Your Pixel Legends",
-      "genre": "RPG · Pixel art",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/97768662374860/"
-    },
-    {
-      "name": "Duel des Légendes",
-      "genre": "FPS · Duel",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/136004957160673/"
-    },
-    {
-      "name": "1000 LAYERS",
-      "genre": "Simulateur · Creusage",
-      "status": "🟢 En ligne",
-      "url": "https://www.roblox.com/fr/games/72086531480510/"
-    }
+    "Les bugs se signalent dans le salon feedback du jeu, pas en vocal à 3h du matin.",
+    "Le staff a le dernier mot. Un souci ? Contacte un membre du staff."
   ]
 }

@@ -1,36 +1,30 @@
 # Bot Taeok games
 
-Deux scripts :
-- `npm run setup` → crée **tout le serveur** (rôles, catégories, salons, permissions, message de règles, liens des jeux) d'après `config.json`. Relançable sans doublons.
-- `npm start` → bot permanent : message de bienvenue, rôle ⭐ Membre quand on réagit ✅ aux règles, commandes `/jeux` et `/site`.
+- `npm run setup` crée la structure du serveur. Relançable : il ne crée que ce qui manque.
+- `npm run setup -- --archiver` range en plus les anciens salons dans une catégorie cachée.
+- `npm start` lance le bot permanent. `npm test` lance les tests, sans toucher à Discord.
 
-## Installation (5 min)
+La structure et les commandes sont décrites dans `../STRUCTURE.md`.
 
-1. **Crée l'application** : https://discord.com/developers/applications → *New Application* → « Taeok games »
-2. Onglet **Bot** → *Reset Token* → copie le token. Active **Server Members Intent** et **Message Content Intent**.
-3. Onglet **OAuth2 → URL Generator** : coche `bot` + `applications.commands`, permissions **Administrator** (simple pour le setup, tu pourras réduire après). Ouvre l'URL générée et ajoute le bot sur ton serveur.
-4. Dans Discord, active le *Mode développeur* (Paramètres → Avancés), clic droit sur ton serveur → *Copier l'identifiant*.
-5. Ici :
-   ```bash
-   cp .env.example .env   # puis remplis DISCORD_TOKEN et GUILD_ID
-   npm install
-   npm run setup
-   npm start
-   ```
+## Installation
 
-> ⚠️ Ne partage jamais `.env`. Le rôle du bot doit être **au-dessus** des rôles qu'il crée dans la liste des rôles (sinon il ne pourra pas attribuer ⭐ Membre).
+1. https://discord.com/developers/applications → *New Application* → onglet **Bot** → copie le token et active **Server Members Intent**.
+2. **OAuth2 → URL Generator** : coche `bot` et `applications.commands`, permission **Administrator**, puis ouvre l'URL pour ajouter le bot.
+3. Place le rôle du bot tout en haut de la liste des rôles.
+4. Sur le serveur : Paramètres → **Activer la communauté** (pour les forums « feedback »).
+5. Copie `.env.example` en `.env`, remplis `DISCORD_TOKEN` et `GUILD_ID`, puis `npm install` et `npm run setup`.
 
-## Personnaliser
-Tout est dans `config.json` : rôles, salons, règles, jeux. Modifie puis relance `npm run setup`.
+Pour essayer sans risque, crée un serveur vide, invites-y le bot et mets son identifiant dans `GUILD_ID`.
+Un seul bot doit tourner à la fois avec le même token sur le même serveur.
 
-## Déployer sur Railway (bot 24/7, Mac éteint)
+## Déployer sur Railway
 
-Le dossier contient déjà `Dockerfile` + `railway.json`. Seul `bot.js` tourne sur Railway ; `npm run setup` se lance une fois depuis ton Mac.
+1. *Deploy from GitHub repo*, dossier racine `discord/bot`.
+2. Onglet **Variables** : `DISCORD_TOKEN`, `GUILD_ID` et `GITHUB_TOKEN`.
 
-1. Mets ce dossier (`discord/bot`) sur GitHub (repo privé). `.env` est ignoré par git : **jamais** de token sur GitHub.
-2. https://railway.app → *New Project* → *Deploy from GitHub repo* → choisis le repo.
-3. Onglet **Variables** → ajoute `DISCORD_TOKEN` et `GUILD_ID` (mêmes valeurs que ton `.env`).
-4. Railway build l'image et lance `node bot.js`. Onglet **Deployments → Logs** : tu dois voir `Bot connecté : Taeok games#1234`.
-5. Pas de domaine / port à configurer : un bot Discord n'expose rien, il se connecte lui-même à Discord.
+`GITHUB_TOKEN` permet au bot d'enregistrer les jeux, les codes et les annonces dans `site/data/games.json`. Sans lui, sur Railway, `/jeu` et `/code` refusent d'enregistrer.
+Pour le créer : GitHub → Settings → Developer settings → **Fine-grained tokens**, accès au seul dépôt `taeokgames`, permission **Contents : Read and write**. Note sa date d'expiration.
 
-Chaque `git push` redéploie automatiquement. Le plan gratuit / Hobby suffit largement (le bot consomme ~50 Mo de RAM).
+Facultatif : `GITHUB_REPO` (par défaut `tawaoh0/taeokgames`) et `GITHUB_BRANCH` (`main`).
+
+Fais un `git pull` avant de relancer le setup depuis ton Mac, pour partir de la dernière liste de jeux.

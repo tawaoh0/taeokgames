@@ -1,6 +1,6 @@
 (async () => {
-  const { $, esc, nf, init, reveal, loadStats, slug, still } = window.FX;
-  const D = window.TAEOK, S = await loadStats();
+  const { $, esc, nf, init, reveal, loadData, slug, still } = window.FX;
+  const D = window.TAEOK, S = await loadData();
 
   // ── Données : stats Roblox rattachées à chaque jeu, tri par visites ──
   const placeOf = (url) => (url && url.match(/games\/(\d+)/) || [])[1];
@@ -16,7 +16,7 @@
   // ── Liens ────────────────────────────────────────────────
   ['nav-discord', 'hero-discord'].forEach((id) => { $('#' + id).href = D.links.discord; });
   $('#hero-roblox').href = D.links.roblox;
-  $('#footer-links').innerHTML = Object.entries(D.links).filter(([k, u]) => u && k !== 'statsUrl')
+  $('#footer-links').innerHTML = Object.entries(D.links).filter(([k, u]) => u && !k.endsWith('Url'))
     .map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${k}</a>`).join('')
     + '<a href="stats.html">stats</a>';
 
