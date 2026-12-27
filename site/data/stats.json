@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-27T04:00:02.860Z",
+ "updatedAt": "2026-12-27T12:34:49.209Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,14 +149,15 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 7,
-   "visits": 44205,
-   "favorites": 1198,
+   "playing": 4,
+   "visits": 44602,
+   "favorites": 1201,
    "up": 32,
    "down": 21,
    "created": "2026-11-03T08:41:13.267Z",
-   "updated": "2026-12-26T12:31:13.575Z",
+   "updated": "2026-12-27T12:10:36.24Z",
    "updateLog": [
+    "2026-12-27T12:10:36.24Z",
     "2026-12-26T12:31:13.575Z",
     "2026-12-26T08:24:49.702Z",
     "2026-12-25T20:26:28.885Z",
@@ -185,8 +186,7 @@
     "2026-11-26T13:32:55.972Z",
     "2026-11-26T01:20:45.981Z",
     "2026-11-25T16:39:31.732Z",
-    "2026-11-24T18:46:04.975Z",
-    "2026-11-24T16:05:34.49Z"
+    "2026-11-24T18:46:04.975Z"
    ],
    "icon": "https://tr.rbxcdn.com/180DAY-92367f97eb6e34acc4a227b609cc2a06/512/512/Image/Png/noFilter",
    "thumbs": [
@@ -239,14 +239,15 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 3,
-   "visits": 1133,
-   "favorites": 11,
-   "up": 10,
+   "playing": 1,
+   "visits": 1224,
+   "favorites": 12,
+   "up": 12,
    "down": 8,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-26T08:20:58.624Z",
+   "updated": "2026-12-27T09:25:53.552Z",
    "updateLog": [
+    "2026-12-27T09:25:53.552Z",
     "2026-12-26T08:20:58.624Z",
     "2026-12-25T21:30:36.303Z",
     "2026-12-24T20:48:32.348Z",
@@ -259,7 +260,7 @@
     "2026-12-16T06:38:09.79Z",
     "2026-12-15T12:42:43.338Z"
    ],
-   "icon": "https://tr.rbxcdn.com/180DAY-4c9459e86df51bb4d176005c9103ce91/512/512/Image/Png/noFilter",
+   "icon": "https://tr.rbxcdn.com/180DAY-abcc0cd4cf4095606c3614dbc795c5f3/512/512/Image/Png/noFilter",
    "thumbs": [
     "https://tr.rbxcdn.com/180DAY-636f76536a3e219402eee00ae3c17f09/768/432/Image/Png/noFilter",
     "https://tr.rbxcdn.com/180DAY-d41c806ce7a83064f342a5d4be9ab2fc/768/432/Image/Png/noFilter",
@@ -290,13 +291,14 @@
    "universeId": 10792733591,
    "name": "Kaefus ",
    "playing": 0,
-   "visits": 44,
+   "visits": 47,
    "favorites": 0,
    "up": 1,
    "down": 0,
    "created": "2026-12-22T13:55:56.476Z",
-   "updated": "2026-12-27T01:04:22.923Z",
+   "updated": "2026-12-27T12:31:10.034Z",
    "updateLog": [
+    "2026-12-27T12:31:10.034Z",
     "2026-12-27T01:04:22.923Z",
     "2026-12-26T21:06:24.563Z",
     "2026-12-26T12:16:53.991Z",
