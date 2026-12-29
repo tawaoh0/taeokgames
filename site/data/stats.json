@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-28T15:27:10.261Z",
+ "updatedAt": "2026-12-29T01:26:47.286Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -27,7 +27,7 @@
    "name": "[🎃] Shroom Forge simulator ",
    "playing": 0,
    "visits": 1474,
-   "favorites": 40,
+   "favorites": 39,
    "up": 10,
    "down": 11,
    "created": "2026-09-17T22:55:04.551Z",
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 8,
-   "visits": 45890,
-   "favorites": 1219,
+   "playing": 0,
+   "visits": 46130,
+   "favorites": 1224,
    "up": 32,
    "down": 22,
    "created": "2026-11-03T08:41:13.267Z",
@@ -239,14 +239,15 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 3,
-   "visits": 1502,
+   "playing": 5,
+   "visits": 1589,
    "favorites": 14,
    "up": 15,
    "down": 8,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-28T09:09:32.122Z",
+   "updated": "2026-12-28T22:30:45.418Z",
    "updateLog": [
+    "2026-12-28T22:30:45.418Z",
     "2026-12-28T09:09:32.122Z",
     "2026-12-27T21:22:09.876Z",
     "2026-12-27T09:25:53.552Z",
@@ -292,14 +293,15 @@
   "84073862341439": {
    "universeId": 10792733591,
    "name": "[NEW ⚔️] Kaefus: Turn-Based RPG",
-   "playing": 0,
-   "visits": 55,
+   "playing": 1,
+   "visits": 112,
    "favorites": 0,
    "up": 1,
    "down": 0,
    "created": "2026-12-22T13:55:56.476Z",
-   "updated": "2026-12-28T14:50:19.05Z",
+   "updated": "2026-12-28T22:59:24.768Z",
    "updateLog": [
+    "2026-12-28T22:59:24.768Z",
     "2026-12-28T14:50:19.05Z",
     "2026-12-27T22:23:29.266Z",
     "2026-12-27T21:43:15.411Z",
@@ -316,9 +318,12 @@
     "2026-12-23T23:57:26.661Z",
     "2026-12-23T22:28:52.578Z"
    ],
-   "icon": "https://tr.rbxcdn.com/180DAY-da881123b07f5c72b808465da16c853a/512/512/Image/Png/noFilter",
+   "icon": "https://tr.rbxcdn.com/180DAY-158cdd9ebd351b3b6157082aaa8f10ab/512/512/Image/Png/noFilter",
    "thumbs": [
-    "https://tr.rbxcdn.com/180DAY-6797581e6152065cf8e8be7602e58b8a/768/432/Image/Png/noFilter"
+    "https://tr.rbxcdn.com/180DAY-5ba6ffa92f53fd86120e629e9c6ecf97/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-f82e5a675b71b99d3b2269c084f522dd/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-653649830904dd00662f4d0d91307b0e/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-7d7f8e9003aa1bbd7c52561ead8d9b8b/768/432/Image/Png/noFilter"
    ]
   }
  }
