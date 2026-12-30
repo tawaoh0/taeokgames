@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-30T13:35:20.947Z",
+ "updatedAt": "2026-12-30T23:13:37.644Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,9 +149,9 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 1,
-   "visits": 46270,
-   "favorites": 1225,
+   "playing": 0,
+   "visits": 46289,
+   "favorites": 1226,
    "up": 32,
    "down": 23,
    "created": "2026-11-03T08:41:13.267Z",
@@ -240,13 +240,14 @@
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
    "playing": 1,
-   "visits": 1928,
-   "favorites": 17,
-   "up": 15,
-   "down": 8,
+   "visits": 2049,
+   "favorites": 18,
+   "up": 16,
+   "down": 9,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-30T10:35:16.715Z",
+   "updated": "2026-12-30T23:11:19.44Z",
    "updateLog": [
+    "2026-12-30T23:11:19.44Z",
     "2026-12-30T10:35:16.715Z",
     "2026-12-29T19:39:25.388Z",
     "2026-12-29T12:12:26.982Z",
@@ -296,9 +297,9 @@
   "84073862341439": {
    "universeId": 10792733591,
    "name": "[NEW ⚔️] Kaefus: Turn-Based RPG",
-   "playing": 1,
-   "visits": 522,
-   "favorites": 6,
+   "playing": 0,
+   "visits": 623,
+   "favorites": 7,
    "up": 3,
    "down": 1,
    "created": "2026-12-22T13:55:56.476Z",
@@ -330,6 +331,27 @@
     "https://tr.rbxcdn.com/180DAY-f82e5a675b71b99d3b2269c084f522dd/768/432/Image/Png/noFilter",
     "https://tr.rbxcdn.com/180DAY-653649830904dd00662f4d0d91307b0e/768/432/Image/Png/noFilter",
     "https://tr.rbxcdn.com/180DAY-7d7f8e9003aa1bbd7c52561ead8d9b8b/768/432/Image/Png/noFilter"
+   ]
+  },
+  "94757871830819": {
+   "universeId": 10797431305,
+   "name": "+1 Plate Per Step",
+   "playing": 0,
+   "visits": 2,
+   "favorites": 0,
+   "up": 0,
+   "down": 0,
+   "created": "2026-12-30T13:53:57.544Z",
+   "updated": "2026-12-30T23:04:11.186Z",
+   "updateLog": [
+    "2026-12-30T23:04:11.186Z"
+   ],
+   "icon": "https://tr.rbxcdn.com/180DAY-2d351eef8934a0f4f5b04279e3b3dd9b/512/512/Image/Png/noFilter",
+   "thumbs": [
+    "https://tr.rbxcdn.com/180DAY-51ffa620891b2345a9e1cd2883ede04a/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-3348bfd34fe218de58316e89b938cffc/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-9871d9ecc8bf86889b99cc2c94ab2d4d/768/432/Image/Png/noFilter",
+    "https://tr.rbxcdn.com/180DAY-d2064fbcb446bb1bbf542491ea21b713/768/432/Image/Png/noFilter"
    ]
   }
  }
