@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2026-12-29T23:00:30.302Z",
+ "updatedAt": "2026-12-30T04:44:09.933Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -150,7 +150,7 @@
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
    "playing": 0,
-   "visits": 46233,
+   "visits": 46247,
    "favorites": 1225,
    "up": 32,
    "down": 23,
@@ -239,9 +239,9 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 3,
-   "visits": 1779,
-   "favorites": 16,
+   "playing": 1,
+   "visits": 1827,
+   "favorites": 17,
    "up": 15,
    "down": 8,
    "created": "2026-12-12T09:36:21.37Z",
@@ -295,8 +295,8 @@
   "84073862341439": {
    "universeId": 10792733591,
    "name": "[NEW ⚔️] Kaefus: Turn-Based RPG",
-   "playing": 2,
-   "visits": 404,
+   "playing": 0,
+   "visits": 453,
    "favorites": 6,
    "up": 3,
    "down": 1,
