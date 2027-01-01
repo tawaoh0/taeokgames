@@ -1,6 +1,6 @@
 {
  "groupId": "541274555",
- "updatedAt": "2027-01-01T14:25:28.992Z",
+ "updatedAt": "2027-01-01T23:12:01.873Z",
  "games": {
   "97611163590541": {
    "universeId": 10766423957,
@@ -149,8 +149,8 @@
   "72176707842436": {
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
-   "playing": 0,
-   "visits": 46374,
+   "playing": 1,
+   "visits": 46402,
    "favorites": 1228,
    "up": 32,
    "down": 23,
@@ -239,14 +239,15 @@
   "97768662374860": {
    "universeId": 10785679562,
    "name": "[NEW] Your pixel legends",
-   "playing": 1,
-   "visits": 2367,
+   "playing": 3,
+   "visits": 2452,
    "favorites": 20,
    "up": 16,
    "down": 11,
    "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2026-12-31T11:39:30.169Z",
+   "updated": "2027-01-01T22:00:50.689Z",
    "updateLog": [
+    "2027-01-01T22:00:50.689Z",
     "2026-12-31T11:39:30.169Z",
     "2026-12-30T23:11:19.44Z",
     "2026-12-30T10:35:16.715Z",
@@ -337,14 +338,15 @@
   "94757871830819": {
    "universeId": 10797431305,
    "name": "+1 Plate Per Step",
-   "playing": 6,
-   "visits": 55,
-   "favorites": 0,
+   "playing": 2,
+   "visits": 275,
+   "favorites": 1,
    "up": 1,
    "down": 0,
    "created": "2026-12-30T13:53:57.544Z",
-   "updated": "2027-01-01T11:48:54.451Z",
+   "updated": "2027-01-01T22:04:47.847Z",
    "updateLog": [
+    "2027-01-01T22:04:47.847Z",
     "2027-01-01T11:48:54.451Z",
     "2026-12-31T11:38:35.904Z",
     "2026-12-30T23:29:00.813Z",
