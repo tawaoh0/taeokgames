@@ -1,7 +1,23 @@
 {
  "groupId": "541274555",
- "updatedAt": "2027-01-02T04:39:21.012Z",
+ "updatedAt": "2027-01-02T12:57:03.332Z",
  "games": {
+  "0": {
+   "universeId": 0,
+   "name": "[TITLE UNAVAILABLE]",
+   "playing": 0,
+   "visits": 0,
+   "favorites": 0,
+   "up": 0,
+   "down": 0,
+   "created": "0001-01-01T05:51:00Z",
+   "updated": "0001-01-01T05:51:00Z",
+   "updateLog": [
+    "0001-01-01T05:51:00Z"
+   ],
+   "icon": null,
+   "thumbs": []
+  },
   "97611163590541": {
    "universeId": 10766423957,
    "name": "Terravora",
@@ -68,7 +84,7 @@
    "universeId": 10768596354,
    "name": "Steal an EGG in another World 🌏",
    "playing": 0,
-   "visits": 1386,
+   "visits": 1387,
    "favorites": 3,
    "up": 4,
    "down": 4,
@@ -150,7 +166,7 @@
    "universeId": 10774476701,
    "name": "⛏️ Mining Tycoon: Stone Empire",
    "playing": 0,
-   "visits": 46417,
+   "visits": 46436,
    "favorites": 1228,
    "up": 32,
    "down": 23,
@@ -236,47 +252,6 @@
     "https://tr.rbxcdn.com/180DAY-ad4cf65d3c422bfc717932b4f68f31fb/768/432/Image/Png/noFilter"
    ]
   },
-  "97768662374860": {
-   "universeId": 10785679562,
-   "name": "[NEW] Your pixel legends",
-   "playing": 3,
-   "visits": 2527,
-   "favorites": 20,
-   "up": 16,
-   "down": 11,
-   "created": "2026-12-12T09:36:21.37Z",
-   "updated": "2027-01-01T22:00:50.689Z",
-   "updateLog": [
-    "2027-01-01T22:00:50.689Z",
-    "2026-12-31T11:39:30.169Z",
-    "2026-12-30T23:11:19.44Z",
-    "2026-12-30T10:35:16.715Z",
-    "2026-12-29T19:39:25.388Z",
-    "2026-12-29T12:12:26.982Z",
-    "2026-12-28T22:30:45.418Z",
-    "2026-12-28T09:09:32.122Z",
-    "2026-12-27T21:22:09.876Z",
-    "2026-12-27T09:25:53.552Z",
-    "2026-12-26T08:20:58.624Z",
-    "2026-12-25T21:30:36.303Z",
-    "2026-12-24T20:48:32.348Z",
-    "2026-12-24T11:48:10.08Z",
-    "2026-12-23T17:36:02.392Z",
-    "2026-12-23T12:14:30.342Z",
-    "2026-12-22T21:11:21.582Z",
-    "2026-12-22T17:58:37.229Z",
-    "2026-12-21T19:48:46.178Z",
-    "2026-12-16T06:38:09.79Z",
-    "2026-12-15T12:42:43.338Z"
-   ],
-   "icon": "https://tr.rbxcdn.com/180DAY-abcc0cd4cf4095606c3614dbc795c5f3/512/512/Image/Png/noFilter",
-   "thumbs": [
-    "https://tr.rbxcdn.com/180DAY-636f76536a3e219402eee00ae3c17f09/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-d41c806ce7a83064f342a5d4be9ab2fc/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-220ffacabbbdfc77647401f73c25ba44/768/432/Image/Png/noFilter",
-    "https://tr.rbxcdn.com/180DAY-ebaa6029746c0ec95b4ba485ce65c0cf/768/432/Image/Png/noFilter"
-   ]
-  },
   "104177155611295": {
    "universeId": 10787456428,
    "name": "Christmas Gift Empire! 🎁",
@@ -300,7 +275,7 @@
    "universeId": 10792733591,
    "name": "[NEW ⚔️] Kaefus: Turn-Based RPG",
    "playing": 0,
-   "visits": 625,
+   "visits": 626,
    "favorites": 8,
    "up": 3,
    "down": 1,
@@ -338,14 +313,15 @@
   "94757871830819": {
    "universeId": 10797431305,
    "name": "+1 Plate Per Step",
-   "playing": 2,
-   "visits": 463,
+   "playing": 7,
+   "visits": 690,
    "favorites": 3,
-   "up": 1,
+   "up": 2,
    "down": 1,
    "created": "2026-12-30T13:53:57.544Z",
-   "updated": "2027-01-01T22:04:47.847Z",
+   "updated": "2027-01-02T12:49:11.783Z",
    "updateLog": [
+    "2027-01-02T12:49:11.783Z",
     "2027-01-01T22:04:47.847Z",
     "2027-01-01T11:48:54.451Z",
     "2026-12-31T11:38:35.904Z",
